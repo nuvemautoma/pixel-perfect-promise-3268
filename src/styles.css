@@ -31,3 +31,25 @@
 .sidebar nav{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:none;scrollbar-width:none}
 .sidebar nav::-webkit-scrollbar{display:none}
 .sidebar-bottom{padding-top:12px}
+/* Intermediate POS typography, without enlarging the layout or sidebar. */
+.pos-page .search-box input{font-size:13px}
+.pos-page .category-tabs>button{font-size:11px}
+.pos-page .catalog-caption>span{font-size:13px}
+.pos-page .catalog-caption>small{font-size:10px}
+.pos-page .product-details>small{font-size:10px}
+.pos-page .product-details h3{font-size:13px;line-height:1.35;white-space:normal;overflow:visible;overflow-wrap:anywhere;margin:5px 0 8px}
+.pos-page .product-bottom strong{font-size:15px}
+.pos-page .product-bottom>div>span{font-size:11px}
+.pos-page .sale-type{font-size:11px;line-height:1.4}
+.pos-page .sale-type svg{width:12px;height:12px}
+.pos-page .cart-heading h2{font-size:16px}
+.pos-page .customer-button{font-size:11px}
+.pos-page .cart-item-top>strong,.pos-page .cart-item-bottom>strong{font-size:12px}
+.pos-page .cart-item-content>small,.pos-page .quantity-control span{font-size:10px}
+.pos-page .cart-summary>div:not(.payment-options):not(.payment-label):not(.sale-safe){font-size:12px}
+.pos-page .discount-link,.pos-page .payment-options>button{font-size:11px}
+.pos-page .grand-total>strong:first-child{font-size:15px}
+.pos-page .grand-total>strong:last-child{font-size:26px}
+.pos-page .action{font-size:13px}
+.pos-page .payment-label,.pos-page .payment-label>span,.pos-page .sale-safe{font-size:9px}
+.pos-page .button-shortcut{font-size:10px}
