@@ -27,6 +27,8 @@
 .pos-layout .topbar{height:48px;flex-shrink:0;padding:0 18px}
 .pos-layout .app-footer{display:none}
 .pos-layout .sidebar{padding-top:18px}
+.product-photo{position:relative}
+.product-sprite{position:absolute;width:400%;height:300%;max-width:none;object-fit:fill;pointer-events:none}
 .sidebar{overflow:hidden;overscroll-behavior:none}
 .sidebar>a,.sidebar>.store-label,.sidebar>.nav-caption,.sidebar-bottom{flex-shrink:0}
 .sidebar nav{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:none;scrollbar-width:none}
@@ -54,7 +56,7 @@
 .pos-page .catalog-caption>span{font-size:15px}
 .pos-page .catalog-caption b{font-size:13px}
 .pos-page .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-content:start}
-.pos-page .product-card{display:grid;grid-template-columns:70px minmax(0,1fr);position:relative;box-shadow:var(--warm-shadow);overflow:hidden;border-radius:10px}
+.pos-page .product-card{display:grid;grid-template-columns:70px minmax(0,1fr);position:relative;min-height:110px;box-shadow:var(--warm-shadow);overflow:hidden;border-radius:10px}
 .pos-page .catalog-photo{height:100%;min-height:108px;aspect-ratio:auto;border-right:1px solid var(--border)}
 .pos-page .product-card:hover{transform:none;background:var(--secondary)}
 .pos-page .product-details{padding:8px 10px 8px 8px;min-width:0}
