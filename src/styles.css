@@ -27,7 +27,11 @@
 .pos-layout .topbar{height:48px;flex-shrink:0;padding:0 18px}
 .pos-layout .app-footer{display:none}
 .pos-layout .sidebar{padding-top:18px}
-.pos-layout .sidebar nav{min-height:0;overflow-y:auto}
+.sidebar{overflow:hidden;overscroll-behavior:none}
+.sidebar>a,.sidebar>.store-label,.sidebar>.nav-caption,.sidebar-bottom{flex-shrink:0}
+.sidebar nav{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:none;scrollbar-width:none}
+.sidebar nav::-webkit-scrollbar{display:none}
+.sidebar-bottom{padding-top:12px}
 .pos-layout .store-label{margin:14px 9px}
 .pos-layout .nav-caption{margin-bottom:6px}
 .pos-layout .management-caption{margin-top:14px}
@@ -50,14 +54,15 @@
 .pos-page .catalog-caption>span{font-size:15px}
 .pos-page .catalog-caption b{font-size:13px}
 .pos-page .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-content:start}
-.pos-page .product-card{box-shadow:none;overflow:visible}
+.pos-page .product-card{display:grid;grid-template-columns:70px minmax(0,1fr);position:relative;box-shadow:var(--warm-shadow);overflow:hidden;border-radius:10px}
+.pos-page .catalog-photo{height:100%;min-height:108px;aspect-ratio:auto;border-right:1px solid var(--border)}
 .pos-page .product-card:hover{transform:none;background:var(--secondary)}
-.pos-page .product-details{padding:8px 12px}
-.pos-page .product-details h3{font-size:17px;line-height:1.25;font-weight:600;white-space:normal;overflow:visible;margin:0 0 8px;min-height:0;letter-spacing:-.2px}
-.pos-page .product-bottom strong{font-size:19px;letter-spacing:-.3px}
+.pos-page .product-details{padding:8px 10px 8px 8px;min-width:0}
+.pos-page .product-details h3{font-size:16px;line-height:1.25;font-weight:600;white-space:normal;overflow:visible;margin:0 0 4px;min-height:0;letter-spacing:-.2px}
+.pos-page .product-bottom strong{font-size:18px;letter-spacing:-.3px}
 .pos-page .product-bottom>div>span{font-size:14px;color:var(--foreground)}
-.pos-page .product-add{width:28px;height:28px;flex-shrink:0}
-.pos-page .sale-type{font-size:15px;font-weight:550;line-height:1.3;gap:6px;margin-top:7px;color:var(--foreground)}
+.pos-page .product-add{position:absolute;left:40px;bottom:6px;width:24px;height:24px;background:var(--card);border:1px solid var(--border);box-shadow:var(--warm-shadow);flex-shrink:0}
+.pos-page .sale-type{font-size:15px;font-weight:550;line-height:1.3;gap:4px;margin-top:4px;color:var(--foreground)}
 .pos-page .sale-type.by-weight{color:var(--primary)}
 .pos-page .cart-panel{display:flex;flex-direction:column;min-height:0;margin:0;box-shadow:none}
 .pos-page .cart-heading{padding:12px 14px 8px;flex-shrink:0}
@@ -117,9 +122,10 @@
  .pos-page{padding:12px 10px}
  .pos-page .pos-heading h1{font-size:22px}
  .pos-page .pos-columns{grid-template-columns:minmax(0,1fr)}
- .pos-page .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pos-page .product-grid{grid-template-columns:minmax(0,1fr)}
  .pos-page .category-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
- .pos-page .product-details{padding:10px 8px}
+ .pos-page .product-card{grid-template-columns:86px minmax(0,1fr)}
+ .pos-page .product-details{padding:10px 12px}
  .pos-page .product-details h3{font-size:16px}
  .pos-page .product-bottom{flex-wrap:wrap}
  .pos-page .product-bottom strong{font-size:17px}
