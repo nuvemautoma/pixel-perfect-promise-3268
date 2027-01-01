@@ -1,23 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
+import { createFileRoute } from '@tanstack/react-router';
+import { PosView } from '@/components/pos-view';
+export const Route = createFileRoute('/')({
+ validateSearch: (search: Record<string, unknown>): {q?: string; category?: string} => ({...(typeof search['q'] === 'string' ? {q: search['q']} : {}), ...(typeof search['category'] === 'string' ? {category: search['category']} : {})}),
+ head: () => ({meta:[{title:'PDV | Soft & Sabor'},{name:'description',content:'Ponto de venda da Soft & Sabor — Sorveteria e Salgaderia.'},{property:'og:title',content:'PDV | Soft & Sabor'},{property:'og:description',content:'Um novo sabor, uma nova venda. Sistema interno demonstrativo.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),
+ component: PosView,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}

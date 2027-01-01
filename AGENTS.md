@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start web routes with a shared React demonstration context; all business data stays fictional and in memory in this frontend-only phase, avoiding accidental real transactions.
+- Keep the POS and management views in reusable components outside route files so a future Windows app can reuse the presentation layer.
