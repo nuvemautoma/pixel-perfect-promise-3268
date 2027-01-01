@@ -53,3 +53,16 @@
 .pos-page .action{font-size:13px}
 .pos-page .payment-label,.pos-page .payment-label>span,.pos-page .sale-safe{font-size:9px}
 .pos-page .button-shortcut{font-size:10px}
+.pos-page .catalog-tip strong{font-size:13px}
+.pos-page .catalog-tip p{font-size:12px;line-height:1.6}
+.pos-page .daily-overview{font-size:12px;gap:8px;flex-wrap:wrap}
+.pos-page .daily-overview strong{font-size:15px}
+.pos-page .daily-overview>span{font-size:11px}
+.pos-page .shortcuts{font-size:12px;flex-wrap:wrap;gap:14px 20px}
+.pos-page .shortcuts kbd{font-size:11px}
+.pos-page .shortcut-end{font-size:12px;display:flex!important}
+.pos-page .shortcut-end>span{font-size:18px}
+.app-footer{font-size:12px;line-height:1.6;flex-wrap:wrap;align-items:center}
+.developer-credit{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}
+.made-with-love{display:inline-flex;align-items:center;gap:6px}
+.made-with-love svg{color:var(--primary);flex-shrink:0}
